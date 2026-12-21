@@ -9,6 +9,7 @@ E-book digital berbentuk flipbook interaktif yang secara **eksklusif** membahas 
 
 ## Struktur File
 - `index.html` — Kerangka utama aplikasi flipbook, topbar, navigasi bawah, drawer daftar isi, dan modal kuis.
+- `panduan.html` - Buku panduan penggunaan e-book interaktif; dapat dicetak atau disimpan sebagai PDF dari browser.
 - `css/styles.css` — Desain sistem modern islami (hijau emerald, ivory, putih, emas lembut), responsif untuk HP, tablet, dan laptop.
 - `js/data.js` — Seluruh data materi Bab 1 (ayat, tajwid, mufradat, terjemahan, manfaat, karakter, sikap, kuis, uraian, portofolio, pengayaan).
 - `js/pages.js` — Renderer 36 halaman flipbook interaktif.
@@ -21,7 +22,7 @@ E-book digital berbentuk flipbook interaktif yang secara **eksklusif** membahas 
 ```bash
 python -m http.server 8080
 ```
-Lalu buka `http://localhost:8080` di browser.
+Lalu buka `http://localhost:8080` di browser. Buku panduan tersedia di `http://localhost:8080/panduan.html`.
 
 ## Cara Publikasi (Mendapatkan URL Publik)
 
