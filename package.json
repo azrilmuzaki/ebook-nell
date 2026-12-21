@@ -1,0 +1,9 @@
+{
+  "name": "ebook-sabar-musibah-dan-ujian",
+  "version": "1.0.0",
+  "description": "E-Book Flipbook Interaktif: Sabar dalam Menghadapi Musibah dan Ujian (Bab 1) — Naylil Ulya Mahdia (NIM 250101119, Kelas 3 H)",
+  "private": true,
+  "scripts": {
+    "start": "python -m http.server 8080"
+  }
+}
